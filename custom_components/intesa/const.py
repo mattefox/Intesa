@@ -1,6 +1,12 @@
 """Costanti di Intesa."""
 DOMAIN = "intesa"
-VERSION = "1.0.0"
+import json as _json
+from pathlib import Path as _Path
+
+try:
+    VERSION = _json.loads((_Path(__file__).parent / "manifest.json").read_text())["version"]
+except Exception:  # pragma: no cover
+    VERSION = "0"
 STORAGE_KEY = "intesa.data"
 STORAGE_VERSION = 1
 URL_BASE = "/intesa_static"
