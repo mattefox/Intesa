@@ -1,0 +1,6 @@
+{
+  "config": {
+    "step": {"user": {"title": "Intesa", "description": "Aggiungi il gioco di carte Intesa. Poi inserisci nella dashboard la scheda 'Intesa'."}},
+    "abort": {"single_instance_allowed": "Intesa è già configurata."}
+  }
+}

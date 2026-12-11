@@ -1,0 +1,874 @@
+[
+ {
+  "id": "o-V1",
+  "level": "V",
+  "title": "",
+  "text": "Sfida dello sguardo: occhi negli occhi, senza ridere. Per disturbare l'altro vale tutto, tranne le mani: smorfie, sussurri, mosse buffe. Chi cede paga pegno: un bacio dove sceglie l'altro.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-V2",
+  "level": "V",
+  "title": "",
+  "text": "Racconta il momento in cui hai pensato per la prima volta: \"mi piace davvero\".",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-V3",
+  "level": "V",
+  "title": "",
+  "text": "Racconta cosa ricordi del primo vero appuntamento e cosa ricordi del primo bacio",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-V4",
+  "level": "V",
+  "title": "",
+  "text": "Raccontami a occhi chiusi dove vorresti che ti seducessi: il luogo, le luci, i profumi. L'altro ascolta.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-V5",
+  "level": "V",
+  "title": "",
+  "text": "Prendi la mano dell'altro e baciala lentamente, un dito alla volta.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-V6",
+  "level": "V",
+  "title": "",
+  "text": "Imita il modo in cui l'altro ti guarda quando ti desidera. L'altro dà un voto da 1 a 10 alla somiglianza.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-V7",
+  "level": "V",
+  "title": "",
+  "text": "Colonna sonora: scegli la canzone che metteresti in sottofondo alla nostra serata perfetta. Mettila in sottofodo e racconta cosa ti comunica.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-V8",
+  "level": "V",
+  "title": "",
+  "text": "Sussurra qualcosa di sexy all'orecchio dell'altro, nel modo che preferisci.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-V9",
+  "level": "V",
+  "title": "",
+  "text": "Massaggia le mani o i piedi dell'altro per 2 minuti, senza fretta. L'altro descrive cosa sente.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-V10",
+  "level": "V",
+  "title": "",
+  "text": "Descrivi il tuo bacio perfetto: lento o impetuoso, dove, per quanto tempo. L'altro lo prova subito.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-V11",
+  "level": "V",
+  "title": "",
+  "text": "Balla un lento tra due sconosciuti che però dimostrano un incredibile feeling, per un minuto.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-V12",
+  "level": "V",
+  "title": "",
+  "text": "Genio della lampada: esprimi tre piccoli desideri per stasera, anche innocenti. L'altro ne esaudisce subito uno a sua scelta; gli altri restano in sospeso.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-G1",
+  "level": "G",
+  "title": "",
+  "text": "Massaggia il collo e le spalle dell'altro per 2 minuti. L'altro dice \"più forte\" o \"più piano\".",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-G2",
+  "level": "G",
+  "title": "",
+  "text": "Bacia l'altro sul collo, partendo dall'orecchio, per 1 minuto.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-G3",
+  "level": "G",
+  "title": "",
+  "text": "A occhi chiusi, l'altro indica con un dito dove vuole essere baciato. Tu esegui, tre baci.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-G4",
+  "level": "G",
+  "title": "",
+  "text": "Accarezza l'interno dei polsi e delle braccia dell'altro con la punta delle dita, per 1 minuto.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-G5",
+  "level": "G",
+  "title": "",
+  "text": "Accarezza l'altro sopra la biancheria per 2 minuti. Lui o lei guida la tua mano.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-G6",
+  "level": "G",
+  "title": "",
+  "text": "Massaggia la schiena nuda dell'altro con olio o crema per 3 minuti.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-G7",
+  "level": "G",
+  "title": "",
+  "text": "Siediti sull'altro e baciatevi per 2 minuti, senza usare le mani.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-G8",
+  "level": "G",
+  "title": "",
+  "text": "Bendate l'altro. Fagli sentire tre tocchi diversi (labbra, dita, respiro). Deve distinguerli.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-G9",
+  "level": "G",
+  "title": "",
+  "text": "Bacia l'altro dal collo fino all'ombelico, senza fretta.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-G10",
+  "level": "G",
+  "title": "",
+  "text": "Fai scegliere all'altro una zona del tuo corpo da baciare e accarezzare per 1 minuto.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-G11",
+  "level": "G",
+  "title": "",
+  "text": "Spogliatevi a vicenda, a turno, un capo alla volta, guardandovi negli occhi.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-G12",
+  "level": "G",
+  "title": "",
+  "text": "Posa le labbra vicino all'orecchio dell'altro e respira lentamente per 30 secondi, senza toccarlo.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-A1",
+  "level": "A",
+  "title": "",
+  "text": "Confessione a bassa voce: racconta una volta in cui hai pensato a me in un momento in cui non dovevi. L'altro può chiedere un solo dettaglio.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-A2",
+  "level": "A",
+  "title": "",
+  "text": "Parola in codice: scegli una parola o un gesto segreto che da stasera significa \"ti desidero\". L'altro deve ricordarlo e usarlo più tardi.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-A3",
+  "level": "A",
+  "title": "",
+  "text": "Bacia l'altro dove credi gli piaccia di più. L'altro ti dà un voto da 0 a 5, dove 5 è il massimo. Se prendi meno di 3, riprova in un altro punto.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-A4",
+  "level": "A",
+  "title": "",
+  "text": "Due strade: l'altro ti offre due piaceri a scelta (per esempio un massaggio o un bacio lungo). Ne scegli uno subito, l'altro resta in sospeso per dopo.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-A5",
+  "level": "A",
+  "title": "",
+  "text": "Tre indizi: descrivi a voce bassa, senza nominarla, una parte del corpo dell'altro che ti piace tanto. Se l'altro la indovina, baci subito quel punto.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-A6",
+  "level": "A",
+  "title": "",
+  "text": "Verità o brivido: l'altro ti fa una domanda maliziosa. Rispondi, oppure passi e ricevi un respiro lento sul collo per 10 secondi.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-A7",
+  "level": "A",
+  "title": "",
+  "text": "Assaggi alla cieca: bendato, il partner propone in sequenza tre parti del suo corpo, appoggiando le labbra devi indovinare la parte del corpo",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-A8",
+  "level": "A",
+  "title": "",
+  "text": "Acqua e fuoco: l'altro cerca con le dita il tuo punto preferito su cui ami essere baciato e tu rispondi solo \"freddo\", \"tiepido\", \"caldo\" o \"bollente\". Quando lo trova bacio per 1 min",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-A9",
+  "level": "A",
+  "title": "",
+  "text": "Tre sussurri: all'orecchio dell'altro dici una frase dolce, una buffa e una maliziosa, in ordine sparso. L'altro deve capire quale è quale.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-A10",
+  "level": "A",
+  "title": "",
+  "text": "Dimmi un gesto o una frase che ti accende subito, e ripetilo tu per me.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-A11",
+  "level": "A",
+  "title": "",
+  "text": "Baciatevi per 3 minuti. A ogni segnale del timer, cambia l'intensità del bacio.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-A12",
+  "level": "A",
+  "title": "",
+  "text": "Mimo senza parole: rappresenta con i gesti un momento bello vissuto insieme. L'altro deve indovinare quale; se ci riesce, rifate insieme il gesto più romantico di quel momento.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-R1",
+  "level": "R",
+  "title": "",
+  "text": "Fai spogliare l'altro completamente e guardalo per 30 secondi prima di toccarlo.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-R2",
+  "level": "R",
+  "title": "",
+  "text": "Usa solo la bocca: baciare e leccare dove l'altro ti indica, per 3 minuti.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-R3",
+  "level": "R",
+  "title": "",
+  "text": "L'altro sceglie una posizione. Provatela entrambi con calma e senza fretta.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-R4",
+  "level": "R",
+  "title": "",
+  "text": "3 Armi Baci, morsetti, leccatine. Usali per raggiungere il punteggio di 10. Il partner che riceve incrementa (o decrementa) il puteggio",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-R5",
+  "level": "R",
+  "title": "",
+  "text": "Fai un massaggio nudo con olio all'altro, e finisci dove lui o lei ti guida.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-R6",
+  "level": "R",
+  "title": "",
+  "text": "Sesso orale ricevuto per chi pesca.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-R7",
+  "level": "R",
+  "title": "",
+  "text": "Bendato, l'altro riceve tre sorprese: una con la bocca, una con le mani, una a sorpresa",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-R8",
+  "level": "R",
+  "title": "",
+  "text": "123 Stella Il partner non può muoversi, tu puoi tutto.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-R9",
+  "level": "R",
+  "title": "",
+  "text": "Chi pesca è il capo: decide quello che accadrà",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-R10",
+  "level": "R",
+  "title": "",
+  "text": "Stop and Go! Pausa di diseccitazione. Poi provoca il partner per eccitarlo di nuovo. Deve resistere per 1 minuto senza dare segni di eccitazione",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-R11",
+  "level": "R",
+  "title": "",
+  "text": "Usate un oggetto a vostra scelta (piuma, ghiaccio, foulard, giocattolo) per dare piacere all'altro.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-R12",
+  "level": "R",
+  "title": "",
+  "text": "Finale libero: scegliete insieme come concludere la serata.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-J1",
+  "level": "J",
+  "title": "Scegli tu",
+  "text": "Chi pesca sceglie la prossima carta, di qualsiasi livello già sbloccato, e la gioca per l'altro.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-J2",
+  "level": "J",
+  "title": "Scambio",
+  "text": "Invertite i ruoli: la carta appena giocata la fa l'altro su di te.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-J3",
+  "level": "J",
+  "title": "Pausa dolce",
+  "text": "Fermatevi, abbracciatevi per un minuto e bevete qualcosa. Poi decidete se continuare.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-J4",
+  "level": "J",
+  "title": "Desiderio",
+  "text": "Chi pesca esprime un desiderio per l'altro, di qualsiasi tipo. L'altro può accettare o dire stop.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-J5",
+  "level": "J",
+  "title": "Rilancia",
+  "text": "Salta la carta e proponi una tua versione, dello stesso livello o più dolce. L'altro può accettare o dire stop.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-J6",
+  "level": "J",
+  "title": "Rallenta",
+  "text": "Scendete di un livello per un giro intero, poi decidete insieme se risalire.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-J7",
+  "level": "J",
+  "title": "Coccola",
+  "text": "Regala all'altro 2 minuti di coccole a sua scelta (massaggio, carezze, abbracci), poi si riparte.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-J8",
+  "level": "J",
+  "title": "Chiusura",
+  "text": "Chi pesca chiude la serata con un gesto romantico a scelta: un bacio lungo, un abbraccio, una frase.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "o-C1",
+  "level": "J",
+  "title": "Carta doccia",
+  "text": "La serata inizia ad essere impegnativa, è il momento di una doccia perchè puliti è meglio.",
+  "enabled": true,
+  "source": "Originale"
+ },
+ {
+  "id": "c-V1",
+  "level": "V",
+  "title": "",
+  "text": "Racconta la prima cosa che hai pensato di me quando ci siamo conosciuti. Vale anche se era una critica.",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-V2",
+  "level": "V",
+  "title": "",
+  "text": "Guardami negli occhi per 30 secondi senza ridere. Poi dimmi cosa è cambiato in me in questi anni e ti piace ancora di più.",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-V3",
+  "level": "V",
+  "title": "",
+  "text": "Dimmi tre cose di me che ti facevano impazzire all'inizio e una che ti fa impazzire ancora adesso.",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-V4",
+  "level": "V",
+  "title": "",
+  "text": "Rifai il tuo primo approccio con me, ma con voce da film. L'altro dà un voto da 1 a 10.",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-V5",
+  "level": "V",
+  "title": "",
+  "text": "Balla un lento con l'altro per 1 minuto, guancia contro guancia, e sussurra la canzone che ti ricorda noi.",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-V6",
+  "level": "V",
+  "title": "",
+  "text": "Racconta il ricordo più bello, o più ridicolo, di una nostra vacanza. Vince chi fa ridere l'altro.",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-V7",
+  "level": "V",
+  "title": "",
+  "text": "Bacia la mano dell'altro lentamente, un dito alla volta, come nei film d'epoca.",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-V8",
+  "level": "V",
+  "title": "",
+  "text": "Dimmi cosa ho fatto negli ultimi anni che ti ha fatto innamorare di nuovo di me.",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-V9",
+  "level": "V",
+  "title": "",
+  "text": "Massaggia le spalle dell'altro per 2 minuti, mentre lui o lei ti racconta un sogno che non ha ancora realizzato.",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-V10",
+  "level": "V",
+  "title": "",
+  "text": "Sfida dello sguardo: occhi negli occhi, senza ridere. Per disturbare l'altro vale tutto, tranne le mani. Chi cede paga pegno: un bacio dove sceglie l'altro.",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-V11",
+  "level": "V",
+  "title": "",
+  "text": "Scegli una canzone della nostra giovinezza e ballatela scatenati per 1 minuto. Poi fate un lento.",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-V12",
+  "level": "V",
+  "title": "",
+  "text": "Completa tre volte la frase \"mi piaci ancora perché...\": una risposta seria, una buffa e una maliziosa.",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-G1",
+  "level": "G",
+  "title": "",
+  "text": "Dai un pizzicotto sul sedere dell'altro dicendo con aria seria \"controllo qualità\". L'altro risponde con un voto da 0 a 10.",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-G2",
+  "level": "G",
+  "title": "",
+  "text": "Bacia il collo dell'altro per 30 secondi, poi smetti all'improvviso e fai finta di niente. L'altro non può chiedere il bis.",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-G3",
+  "level": "G",
+  "title": "",
+  "text": "Sfiora con la punta delle dita la schiena dell'altro, dal collo in giù, lentamente. Se rabbrividisce, guadagni 1 punto.",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-G4",
+  "level": "G",
+  "title": "",
+  "text": "Solletico malizioso: 30 secondi sul busto dell'altro. Chi resiste senza ridere sceglie la prossima carta.",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-G5",
+  "level": "G",
+  "title": "",
+  "text": "Morsi d'amore: mordicchia piano il lobo, la spalla e il fianco dell'altro e scopri dove reagisce di più.",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-G6",
+  "level": "G",
+  "title": "",
+  "text": "Metti una mano sul cuore e l'altra sul sedere dell'altro, e digli cosa pensi adesso. Senza ridere.",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-G7",
+  "level": "G",
+  "title": "",
+  "text": "Massaggio finto professionale: l'altro è il cliente, tu il massaggiatore con accento straniero. Due minuti su schiena e gambe, battute vietate.",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-G8",
+  "level": "G",
+  "title": "",
+  "text": "Togli un capo all'altro con un solo gesto da cattivo spogliarellista. L'altro vota da 1 a 10.",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-G9",
+  "level": "G",
+  "title": "",
+  "text": "Bacia l'altro in tre punti che di solito trascuri. Dopo ognuno, lui o lei dice \"bravo\" o \"riprova\".",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-G10",
+  "level": "G",
+  "title": "",
+  "text": "Accarezza l'altro sopra la biancheria come se fosse un oggetto prezioso, con guanti immaginari, per 1 minuto.",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-G11",
+  "level": "G",
+  "title": "",
+  "text": "Strusciati sull'altro come un gatto per 1 minuto, miagolando. L'altro deve restare serio.",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-G12",
+  "level": "G",
+  "title": "",
+  "text": "Sussurra all'altro il complimento più sconcio che ti viene, ma con la faccia da funerale. Se ridi tu, perdi un capo.",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-A1",
+  "level": "A",
+  "title": "",
+  "text": "Bendato, esplora con le mani il viso e i capelli dell'altro. Poi descrivi a voce alta cosa \"vedi\": vale anche dire che è invecchiato bene.",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-A2",
+  "level": "A",
+  "title": "",
+  "text": "Bendato, l'altro ti accarezza con tre oggetti di casa (piuma, cucchiaio freddo, foulard). Indovina cosa sono.",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-A3",
+  "level": "A",
+  "title": "",
+  "text": "Bendato, esplora per 2 minuti il corpo vestito dell'altro. Poi fai la mappa a voce: dove è più morbido, più caldo, più solleticoso.",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-A4",
+  "level": "A",
+  "title": "",
+  "text": "Caldo e freddo: bendato, cerca con le labbra il punto scelto dall'altro, che risponde solo \"freddo\", \"tiepido\", \"caldo\" o \"bollente\".",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-A5",
+  "level": "A",
+  "title": "",
+  "text": "Bendato, l'altro ti bacia in tre punti diversi. Indovina dove: per ogni errore togli un capo.",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-A6",
+  "level": "A",
+  "title": "",
+  "text": "Bendato, assaggia tre cose dolci (panna, cioccolato, frutta) appoggiate dall'altro sul suo corpo. Indovina cosa sono e dove.",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-A7",
+  "level": "A",
+  "title": "",
+  "text": "Bendato, cerca con le dita il punto in cui l'altro è più sensibile. Lui o lei non può parlare, solo respirare più forte.",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-A8",
+  "level": "A",
+  "title": "",
+  "text": "Bendato, massaggia l'altro con l'olio per 3 minuti. L'altro ti guida solo con \"più su\", \"più giù\", \"lì\".",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-A9",
+  "level": "A",
+  "title": "",
+  "text": "Bendato, lasciati spogliare lentamente dall'altro. A ogni capo ti sussurra una cosa che gli piace di te.",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-A10",
+  "level": "A",
+  "title": "",
+  "text": "Bendato, scegli tre punti del corpo dell'altro e baciali. L'altro vota ogni scelta da 1 a 10.",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-A11",
+  "level": "A",
+  "title": "",
+  "text": "Ghiaccio o respiro caldo? L'altro alterna i due sul tuo corpo per 1 minuto. Bendato, indovina quale arriva prima che arrivi.",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-A12",
+  "level": "A",
+  "title": "",
+  "text": "Bendatevi entrambi per 2 minuti e accarezzatevi come due ciechi che si incontrano per la prima volta.",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-R1",
+  "level": "R",
+  "title": "",
+  "text": "Dimmi cosa vorresti rifare di quando ci siamo conosciuti e rifacciamolo adesso.",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-R2",
+  "level": "R",
+  "title": "",
+  "text": "Chi pesca è il regista per 10 minuti: decide cosa fa l'altro, con parole e gesti. L'altro può dire solo \"sì\" o \"stop\".",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-R3",
+  "level": "R",
+  "title": "",
+  "text": "Dai piacere all'altro con la bocca per 5 minuti. Chi riceve dà un voto ogni minuto.",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-R4",
+  "level": "R",
+  "title": "",
+  "text": "Tocca l'altro dove sai che gli piace di più, poi dove non ha mai provato.",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-R5",
+  "level": "R",
+  "title": "",
+  "text": "L'altro sceglie una posizione che non fate da anni. Provatela con serietà assoluta e date un voto da 0 a 5.",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-R6",
+  "level": "R",
+  "title": "",
+  "text": "Fate l'amore lentamente, guardandovi negli occhi senza ridere, per 5 minuti.",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-R7",
+  "level": "R",
+  "title": "",
+  "text": "Lezione di piacere: chi pesca è l'allievo e l'altro il maestro. Il maestro dice cosa gli piace, l'allievo prende appunti.",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-R8",
+  "level": "R",
+  "title": "",
+  "text": "Sussurra all'altro cosa gli farai, nei dettagli. Poi eseguilo.",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-R9",
+  "level": "R",
+  "title": "",
+  "text": "Giocate per 10 minuti due sconosciuti che si incontrano in un hotel, poi lasciatevi andare.",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-R10",
+  "level": "R",
+  "title": "",
+  "text": "Fate sesso con la luce accesa. Chi ride per primo ha un pegno scelto dall'altro.",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-R11",
+  "level": "R",
+  "title": "",
+  "text": "Gara d'orgasmo: chi arriva per primo decide cosa fare il prossimo weekend.",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-R12",
+  "level": "R",
+  "title": "",
+  "text": "Finale libero, come vi pare, senza regole. Alla fine, un bacio lungo e un grazie.",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-J3",
+  "level": "J",
+  "title": "Pausa caffè",
+  "text": "Fermatevi, bevete qualcosa e ridete di un ricordo imbarazzante di voi due. Poi si riparte.",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-J4",
+  "level": "J",
+  "title": "Desiderio",
+  "text": "Chi pesca esprime un desiderio, anche birichino. L'altro può accettare, trattare o dire stop.",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-J5",
+  "level": "J",
+  "title": "Rilancia",
+  "text": "Salta la carta e proponi una tua versione, più spinta o più dolce. L'altro può accettare o dire stop.",
+  "enabled": true,
+  "source": "Complici"
+ },
+ {
+  "id": "c-J8",
+  "level": "J",
+  "title": "Chiusura",
+  "text": "Chi pesca chiude la serata con un gesto romantico a scelta: un bacio lungo, un abbraccio, una frase come \"rifarei tutto\".",
+  "enabled": true,
+  "source": "Complici"
+ }
+]

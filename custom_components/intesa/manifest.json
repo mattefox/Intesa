@@ -1,0 +1,13 @@
+{
+  "domain": "intesa",
+  "name": "Intesa",
+  "codeowners": [],
+  "config_flow": true,
+  "dependencies": ["http", "websocket_api", "frontend"],
+  "documentation": "https://github.com/tuo-utente/intesa-ha",
+  "issue_tracker": "https://github.com/tuo-utente/intesa-ha/issues",
+  "integration_type": "service",
+  "iot_class": "local_push",
+  "requirements": [],
+  "version": "1.0.0"
+}
